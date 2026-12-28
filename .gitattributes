@@ -1,0 +1,2 @@
+# Keep the notebook byte for byte, so that its SHA-256 hash stays valid on Windows too
+*.ipynb -text

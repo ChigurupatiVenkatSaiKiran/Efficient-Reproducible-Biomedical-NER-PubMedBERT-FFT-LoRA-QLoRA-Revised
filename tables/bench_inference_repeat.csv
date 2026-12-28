@@ -1,0 +1,5 @@
+variant,ms_per_sentence_bs1,sentences_per_sec_bs32,checkpoint_MB_on_disk,peak_inference_alloc_gb
+Full,27.882,603.479,436.291,0.740
+LoRA (unmerged),70.056,316.733,21.960,0.594
+LoRA (merged),30.750,592.081,21.960,0.531
+QLoRA (4-bit + adapter),116.441,218.387,21.960,0.404

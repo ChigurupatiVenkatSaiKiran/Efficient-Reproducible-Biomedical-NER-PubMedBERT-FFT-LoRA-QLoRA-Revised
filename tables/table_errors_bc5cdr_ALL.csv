@@ -1,0 +1,7 @@
+method,cls,boundary,exact,missed,spurious,type,type_and_boundary
+Full,Chemical,61.8,5090.6,223.6,257.8,5.6,3.4
+Full,Disease,325.2,3820.8,265.0,316.6,7.4,5.6
+LoRA,Chemical,67.0,5084.4,217.8,271.0,9.4,6.4
+LoRA,Disease,351.8,3835.4,222.8,353.0,8.6,5.4
+QLoRA,Chemical,62.0,5091.4,214.0,285.4,13.2,4.4
+QLoRA,Disease,342.6,3834.4,227.6,370.2,12.8,6.6

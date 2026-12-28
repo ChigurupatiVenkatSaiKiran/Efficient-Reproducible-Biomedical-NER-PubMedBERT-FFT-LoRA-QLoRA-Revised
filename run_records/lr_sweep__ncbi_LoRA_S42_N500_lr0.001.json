@@ -1,0 +1,110 @@
+{
+ "arm": "lr_sweep",
+ "dataset": "ncbi",
+ "method": "LoRA",
+ "seed": 42,
+ "size": "500",
+ "n_train": 500,
+ "lr": 0.001,
+ "budget": "stepmatched",
+ "label_smoothing": 0.0,
+ "val_mode": "full",
+ "n_val": 924,
+ "epochs_max": 20,
+ "steps_max": 320,
+ "eval_every": 40,
+ "patience": 3,
+ "precision": "bf16",
+ "model_id": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract",
+ "resumed": false,
+ "run": "ncbi_LoRA_S42_N500_lr0.001",
+ "status": "ok",
+ "cfg_hash": "6e0552924663fa8e",
+ "quantized_layers": 0,
+ "trainable_params": 5310723,
+ "total_params_reported": 114204678,
+ "lora_modules": 72,
+ "devices": [
+  "cuda:0"
+ ],
+ "peak_boundary": "reset at train start; read at train end (includes in-training validation passes; excludes final val/test prediction)",
+ "val_restored_check_f1": 0.782608695652174,
+ "best_checkpoint": "checkpoint-80",
+ "best_ckpt_sha256": "bdd06f2f4135eeb3773222f04ebdbc3ecb93170fc2166885d1375f7837bc7365",
+ "best_step": 80,
+ "best_epoch": 5.0,
+ "best_val_f1_during_training": 0.782608695652174,
+ "steps_completed": 200,
+ "epochs_completed": 12.5,
+ "trainer_state_sha256": "f0b8c72ff2e2d447bad6ca9aca775ede1217d7b320b423ec02b4ee699ef45205",
+ "train_time_min": 3.9045910199483234,
+ "peak_alloc_gb": 0.805385216,
+ "peak_reserved_gb": 0.910163968,
+ "val_curve": [
+  [
+   40,
+   0.704225352112676
+  ],
+  [
+   80,
+   0.782608695652174
+  ],
+  [
+   120,
+   0.7748627211714461
+  ],
+  [
+   160,
+   0.7699171446781389
+  ],
+  [
+   200,
+   0.7755856966707768
+  ]
+ ],
+ "train_loss_curve": [
+  [
+   20,
+   0.8989724159240723
+  ],
+  [
+   40,
+   0.1195064902305603
+  ],
+  [
+   60,
+   0.08588414788246154
+  ],
+  [
+   80,
+   0.040762117505073546
+  ],
+  [
+   100,
+   0.014418181777000428
+  ],
+  [
+   120,
+   0.018227867782115936
+  ],
+  [
+   140,
+   0.01432284116744995
+  ],
+  [
+   160,
+   0.015853819251060487
+  ],
+  [
+   180,
+   0.004539120942354202
+  ],
+  [
+   200,
+   0.002233081869781017
+  ]
+ ],
+ "val_f1": 0.782608695652174,
+ "val_precision": 0.77625,
+ "val_recall": 0.7890724269377383
+}

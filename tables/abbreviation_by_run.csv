@@ -1,0 +1,91 @@
+dataset,method,seed,cls,form,gold,exact,boundary,type,type_and_boundary,missed
+bc5cdr,Full,42,Disease,full name,4024,3388,296,1,7,332
+bc5cdr,Full,42,Chemical,full name,4357,4125,56,4,3,169
+bc5cdr,Full,42,Disease,abbreviation,400,354,7,4,0,35
+bc5cdr,Full,42,Chemical,abbreviation,1028,904,4,3,0,117
+bc5cdr,Full,123,Disease,full name,4024,3514,312,5,5,188
+bc5cdr,Full,123,Chemical,full name,4357,4165,52,3,2,135
+bc5cdr,Full,123,Disease,abbreviation,400,360,7,6,0,27
+bc5cdr,Full,123,Chemical,abbreviation,1028,924,4,3,0,97
+bc5cdr,Full,2024,Disease,full name,4024,3477,338,2,4,203
+bc5cdr,Full,2024,Chemical,full name,4357,4169,59,3,4,122
+bc5cdr,Full,2024,Disease,abbreviation,400,362,7,4,0,27
+bc5cdr,Full,2024,Chemical,abbreviation,1028,945,4,2,0,77
+bc5cdr,Full,7,Disease,full name,4024,3458,327,4,6,229
+bc5cdr,Full,7,Chemical,full name,4357,4171,69,2,4,111
+bc5cdr,Full,7,Disease,abbreviation,400,361,7,6,0,26
+bc5cdr,Full,7,Chemical,abbreviation,1028,945,4,4,2,73
+bc5cdr,Full,99,Disease,full name,4024,3471,319,1,6,227
+bc5cdr,Full,99,Chemical,full name,4357,4168,54,2,2,131
+bc5cdr,Full,99,Disease,abbreviation,400,359,6,4,0,31
+bc5cdr,Full,99,Chemical,abbreviation,1028,937,3,2,0,86
+bc5cdr,LoRA,42,Disease,full name,4024,3484,359,3,7,171
+bc5cdr,LoRA,42,Chemical,full name,4357,4163,65,7,5,117
+bc5cdr,LoRA,42,Disease,abbreviation,400,359,6,4,0,31
+bc5cdr,LoRA,42,Chemical,abbreviation,1028,921,4,6,1,96
+bc5cdr,LoRA,123,Disease,full name,4024,3485,339,3,3,194
+bc5cdr,LoRA,123,Chemical,full name,4357,4145,66,3,3,140
+bc5cdr,LoRA,123,Disease,abbreviation,400,356,6,13,0,25
+bc5cdr,LoRA,123,Chemical,abbreviation,1028,916,5,4,5,98
+bc5cdr,LoRA,2024,Disease,full name,4024,3471,336,3,7,207
+bc5cdr,LoRA,2024,Chemical,full name,4357,4145,60,3,3,146
+bc5cdr,LoRA,2024,Disease,abbreviation,400,362,7,4,0,27
+bc5cdr,LoRA,2024,Chemical,abbreviation,1028,932,7,3,2,84
+bc5cdr,LoRA,7,Disease,full name,4024,3486,332,3,4,199
+bc5cdr,LoRA,7,Chemical,full name,4357,4148,55,9,4,141
+bc5cdr,LoRA,7,Disease,abbreviation,400,365,7,1,0,27
+bc5cdr,LoRA,7,Chemical,abbreviation,1028,928,4,5,2,89
+bc5cdr,LoRA,99,Disease,full name,4024,3442,361,2,6,213
+bc5cdr,LoRA,99,Chemical,full name,4357,4178,67,2,6,104
+bc5cdr,LoRA,99,Disease,abbreviation,400,367,6,7,0,20
+bc5cdr,LoRA,99,Chemical,abbreviation,1028,946,2,5,1,74
+bc5cdr,QLoRA,42,Disease,full name,4024,3457,338,3,7,219
+bc5cdr,QLoRA,42,Chemical,full name,4357,4150,60,6,7,134
+bc5cdr,QLoRA,42,Disease,abbreviation,400,355,7,11,0,27
+bc5cdr,QLoRA,42,Chemical,abbreviation,1028,937,4,8,1,78
+bc5cdr,QLoRA,123,Disease,full name,4024,3494,336,2,5,187
+bc5cdr,QLoRA,123,Chemical,full name,4357,4167,59,9,5,117
+bc5cdr,QLoRA,123,Disease,abbreviation,400,362,3,9,0,26
+bc5cdr,QLoRA,123,Chemical,abbreviation,1028,916,7,7,0,98
+bc5cdr,QLoRA,2024,Disease,full name,4024,3463,349,3,6,203
+bc5cdr,QLoRA,2024,Chemical,full name,4357,4178,50,4,3,122
+bc5cdr,QLoRA,2024,Disease,abbreviation,400,358,6,14,0,22
+bc5cdr,QLoRA,2024,Chemical,abbreviation,1028,937,4,8,0,79
+bc5cdr,QLoRA,7,Disease,full name,4024,3486,324,5,6,203
+bc5cdr,QLoRA,7,Chemical,full name,4357,4165,61,6,2,123
+bc5cdr,QLoRA,7,Disease,abbreviation,400,361,6,7,0,26
+bc5cdr,QLoRA,7,Chemical,abbreviation,1028,929,2,6,0,91
+bc5cdr,QLoRA,99,Disease,full name,4024,3479,338,1,9,197
+bc5cdr,QLoRA,99,Chemical,full name,4357,4159,60,6,4,128
+bc5cdr,QLoRA,99,Disease,abbreviation,400,357,6,9,0,28
+bc5cdr,QLoRA,99,Chemical,abbreviation,1028,919,3,6,0,100
+ncbi,Full,42,Disease,full name,653,554,65,0,0,34
+ncbi,Full,42,Disease,abbreviation,307,297,1,0,0,9
+ncbi,Full,123,Disease,full name,653,558,65,0,0,30
+ncbi,Full,123,Disease,abbreviation,307,297,2,0,0,8
+ncbi,Full,2024,Disease,full name,653,542,63,0,0,48
+ncbi,Full,2024,Disease,abbreviation,307,275,5,0,0,27
+ncbi,Full,7,Disease,full name,653,560,51,0,0,42
+ncbi,Full,7,Disease,abbreviation,307,291,1,0,0,15
+ncbi,Full,99,Disease,full name,653,562,57,0,0,34
+ncbi,Full,99,Disease,abbreviation,307,283,4,0,0,20
+ncbi,LoRA,42,Disease,full name,653,563,49,0,0,41
+ncbi,LoRA,42,Disease,abbreviation,307,294,1,0,0,12
+ncbi,LoRA,123,Disease,full name,653,561,61,0,0,31
+ncbi,LoRA,123,Disease,abbreviation,307,292,2,0,0,13
+ncbi,LoRA,2024,Disease,full name,653,564,56,0,0,33
+ncbi,LoRA,2024,Disease,abbreviation,307,290,1,0,0,16
+ncbi,LoRA,7,Disease,full name,653,568,61,0,0,24
+ncbi,LoRA,7,Disease,abbreviation,307,293,1,0,0,13
+ncbi,LoRA,99,Disease,full name,653,560,54,0,0,39
+ncbi,LoRA,99,Disease,abbreviation,307,290,1,0,0,16
+ncbi,QLoRA,42,Disease,full name,653,556,60,0,0,37
+ncbi,QLoRA,42,Disease,abbreviation,307,294,2,0,0,11
+ncbi,QLoRA,123,Disease,full name,653,564,56,0,0,33
+ncbi,QLoRA,123,Disease,abbreviation,307,293,0,0,0,14
+ncbi,QLoRA,2024,Disease,full name,653,559,60,0,0,34
+ncbi,QLoRA,2024,Disease,abbreviation,307,288,2,0,0,17
+ncbi,QLoRA,7,Disease,full name,653,569,68,0,0,16
+ncbi,QLoRA,7,Disease,abbreviation,307,294,5,0,0,8
+ncbi,QLoRA,99,Disease,full name,653,562,55,0,0,36
+ncbi,QLoRA,99,Disease,abbreviation,307,288,1,0,0,18

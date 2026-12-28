@@ -1,0 +1,125 @@
+{
+ "arm": "lr_sweep",
+ "dataset": "ncbi",
+ "method": "QLoRA",
+ "seed": 42,
+ "size": "500",
+ "n_train": 500,
+ "lr": 0.0003,
+ "budget": "stepmatched",
+ "label_smoothing": 0.0,
+ "val_mode": "full",
+ "n_val": 924,
+ "epochs_max": 20,
+ "steps_max": 320,
+ "eval_every": 40,
+ "patience": 3,
+ "precision": "bf16",
+ "model_id": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract",
+ "resumed": false,
+ "run": "ncbi_QLoRA_S42_N500_lr0.0003",
+ "status": "ok",
+ "cfg_hash": "5671f0a8ee45eccf",
+ "quantized_layers": 72,
+ "quant_type": "nf4",
+ "double_quant": true,
+ "compute_dtype": "bfloat16",
+ "trainable_params": 5310723,
+ "total_params_reported": 71737350,
+ "lora_modules": 72,
+ "devices": [
+  "cuda:0"
+ ],
+ "peak_boundary": "reset at train start; read at train end (includes in-training validation passes; excludes final val/test prediction)",
+ "val_restored_check_f1": 0.7933168316831682,
+ "best_checkpoint": "checkpoint-120",
+ "best_ckpt_sha256": "27272544898246808f13bd910abba17b8e3785b031ed837baf76ff0ca8284217",
+ "best_step": 120,
+ "best_epoch": 7.5,
+ "best_val_f1_during_training": 0.7933168316831682,
+ "steps_completed": 240,
+ "epochs_completed": 15.0,
+ "trainer_state_sha256": "e8acdac13c37f84da33bcf5263ef62493e54e54de349ac7f84a0036242184285",
+ "train_time_min": 6.614917767047882,
+ "peak_alloc_gb": 0.505340928,
+ "peak_reserved_gb": 0.752877568,
+ "val_curve": [
+  [
+   40,
+   0.7248407643312103
+  ],
+  [
+   80,
+   0.7685696746470227
+  ],
+  [
+   120,
+   0.7933168316831682
+  ],
+  [
+   160,
+   0.7653250773993807
+  ],
+  [
+   200,
+   0.7883765003158559
+  ],
+  [
+   240,
+   0.7914303717706365
+  ]
+ ],
+ "train_loss_curve": [
+  [
+   20,
+   1.2187870025634766
+  ],
+  [
+   40,
+   0.21723756790161133
+  ],
+  [
+   60,
+   0.09630707502365113
+  ],
+  [
+   80,
+   0.04621715843677521
+  ],
+  [
+   100,
+   0.022625713050365447
+  ],
+  [
+   120,
+   0.008046184480190278
+  ],
+  [
+   140,
+   0.013259446620941162
+  ],
+  [
+   160,
+   0.009354780614376067
+  ],
+  [
+   180,
+   0.0025885038077831267
+  ],
+  [
+   200,
+   0.0014212410897016525
+  ],
+  [
+   220,
+   0.0023305099457502365
+  ],
+  [
+   240,
+   0.001125419605523348
+  ]
+ ],
+ "val_f1": 0.7933168316831682,
+ "val_precision": 0.773220747889023,
+ "val_recall": 0.8144853875476493
+}

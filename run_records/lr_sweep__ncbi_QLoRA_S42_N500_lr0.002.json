@@ -1,0 +1,101 @@
+{
+ "arm": "lr_sweep",
+ "dataset": "ncbi",
+ "method": "QLoRA",
+ "seed": 42,
+ "size": "500",
+ "n_train": 500,
+ "lr": 0.002,
+ "budget": "stepmatched",
+ "label_smoothing": 0.0,
+ "val_mode": "full",
+ "n_val": 924,
+ "epochs_max": 20,
+ "steps_max": 320,
+ "eval_every": 40,
+ "patience": 3,
+ "precision": "bf16",
+ "model_id": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract",
+ "resumed": false,
+ "run": "ncbi_QLoRA_S42_N500_lr0.002",
+ "status": "ok",
+ "cfg_hash": "715427118984a03d",
+ "quantized_layers": 72,
+ "quant_type": "nf4",
+ "double_quant": true,
+ "compute_dtype": "bfloat16",
+ "trainable_params": 5310723,
+ "total_params_reported": 71737350,
+ "lora_modules": 72,
+ "devices": [
+  "cuda:0"
+ ],
+ "peak_boundary": "reset at train start; read at train end (includes in-training validation passes; excludes final val/test prediction)",
+ "val_restored_check_f1": 0.7489041953663118,
+ "best_checkpoint": "checkpoint-40",
+ "best_ckpt_sha256": "bf458250274fd1a1ebb200fe9546805b007963b2c743324a797b6ad1ca57d0c9",
+ "best_step": 40,
+ "best_epoch": 2.5,
+ "best_val_f1_during_training": 0.7489041953663118,
+ "steps_completed": 160,
+ "epochs_completed": 10.0,
+ "trainer_state_sha256": "9b2c707f8bcf3f6df0d6f7eb510dfe065f05a72cf2df4112581a8e91b31897d0",
+ "train_time_min": 3.9646084268887836,
+ "peak_alloc_gb": 0.506913792,
+ "peak_reserved_gb": 0.773849088,
+ "val_curve": [
+  [
+   40,
+   0.7489041953663118
+  ],
+  [
+   80,
+   0.74189364461738
+  ],
+  [
+   120,
+   0.6961325966850829
+  ],
+  [
+   160,
+   0.700221238938053
+  ]
+ ],
+ "train_loss_curve": [
+  [
+   20,
+   0.7942053794860839
+  ],
+  [
+   40,
+   0.15778552293777465
+  ],
+  [
+   60,
+   0.12107236385345459
+  ],
+  [
+   80,
+   0.11580173969268799
+  ],
+  [
+   100,
+   0.12301794290542603
+  ],
+  [
+   120,
+   0.10145690441131591
+  ],
+  [
+   140,
+   0.06245487332344055
+  ],
+  [
+   160,
+   0.05856227278709412
+  ]
+ ],
+ "val_f1": 0.7489041953663118,
+ "val_precision": 0.7382716049382716,
+ "val_recall": 0.7598475222363406
+}

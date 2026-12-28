@@ -1,0 +1,4 @@
+method,cls,F1_mean,F1_std,P,R,support
+Full,Disease,0.8732,0.0106,0.8676,0.879,960
+LoRA,Disease,0.8791,0.003,0.8679,0.8906,960
+QLoRA,Disease,0.8749,0.0069,0.8615,0.889,960

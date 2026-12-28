@@ -1,0 +1,145 @@
+{
+ "arm": "lr_sweep",
+ "dataset": "ncbi",
+ "method": "Full",
+ "seed": 42,
+ "size": "500",
+ "n_train": 500,
+ "lr": 5e-05,
+ "budget": "stepmatched",
+ "label_smoothing": 0.0,
+ "val_mode": "full",
+ "n_val": 924,
+ "epochs_max": 20,
+ "steps_max": 320,
+ "eval_every": 40,
+ "patience": 3,
+ "precision": "bf16",
+ "model_id": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract",
+ "resumed": false,
+ "run": "ncbi_Full_S42_N500_lr5e-05",
+ "status": "ok",
+ "cfg_hash": "3101ef4a288e7323",
+ "quantized_layers": 0,
+ "trainable_params": 108893955,
+ "total_params_reported": 108893955,
+ "devices": [
+  "cuda:0"
+ ],
+ "peak_boundary": "reset at train start; read at train end (includes in-training validation passes; excludes final val/test prediction)",
+ "val_restored_check_f1": 0.7767354596622889,
+ "best_checkpoint": "checkpoint-200",
+ "best_ckpt_sha256": "575d662cfe6f83f63e204fc1724df5badcbaebe0a6d948c973aec784da3d7544",
+ "best_step": 200,
+ "best_epoch": 12.5,
+ "best_val_f1_during_training": 0.7772215269086359,
+ "steps_completed": 320,
+ "epochs_completed": 20.0,
+ "trainer_state_sha256": "6790acbdfbb7cffa155a9afb50a737f43f87b02b4c725639191274505782da4d",
+ "train_time_min": 4.395460812250773,
+ "peak_alloc_gb": 2.238119936,
+ "peak_reserved_gb": 2.40123904,
+ "val_curve": [
+  [
+   40,
+   0.7517198248905566
+  ],
+  [
+   80,
+   0.7365853658536585
+  ],
+  [
+   120,
+   0.7641975308641974
+  ],
+  [
+   160,
+   0.7659831121833535
+  ],
+  [
+   200,
+   0.7772215269086359
+  ],
+  [
+   240,
+   0.7733499377334994
+  ],
+  [
+   280,
+   0.7741132545115121
+  ],
+  [
+   320,
+   0.775357809583074
+  ]
+ ],
+ "train_loss_curve": [
+  [
+   20,
+   1.1898823738098145
+  ],
+  [
+   40,
+   0.15988947153091432
+  ],
+  [
+   60,
+   0.048323029279708864
+  ],
+  [
+   80,
+   0.021591877937316893
+  ],
+  [
+   100,
+   0.009484829753637314
+  ],
+  [
+   120,
+   0.003973637521266937
+  ],
+  [
+   140,
+   0.002869849093258381
+  ],
+  [
+   160,
+   0.002262727729976177
+  ],
+  [
+   180,
+   0.0011256958357989788
+  ],
+  [
+   200,
+   0.0005497056525200605
+  ],
+  [
+   220,
+   0.0006367587018758058
+  ],
+  [
+   240,
+   0.0004388599656522274
+  ],
+  [
+   260,
+   0.00028254135977476833
+  ],
+  [
+   280,
+   0.00027613386046141384
+  ],
+  [
+   300,
+   0.00038597453385591507
+  ],
+  [
+   320,
+   0.00040712635964155195
+  ]
+ ],
+ "val_f1": 0.7767354596622889,
+ "val_precision": 0.7647783251231527,
+ "val_recall": 0.7890724269377383
+}

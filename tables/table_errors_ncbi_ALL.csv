@@ -1,0 +1,4 @@
+method,cls,boundary,exact,missed,spurious
+Full,Disease,62.8,843.8,53.4,58.6
+LoRA,Disease,57.4,855.0,47.6,60.6
+QLoRA,Disease,61.8,853.4,44.8,67.4

@@ -1,0 +1,101 @@
+{
+ "arm": "orig",
+ "dataset": "bc5cdr",
+ "method": "Full",
+ "seed": 2024,
+ "size": "500",
+ "n_train": 500,
+ "lr": 2e-05,
+ "budget": "fixed4",
+ "label_smoothing": 0.05,
+ "val_mode": "full",
+ "n_val": 5330,
+ "epochs_max": 4,
+ "steps_max": 64,
+ "eval_every": "epoch",
+ "patience": 2,
+ "precision": "bf16",
+ "model_id": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract",
+ "resumed": false,
+ "run": "bc5cdr_Full_S2024_N500_lr2e-05",
+ "status": "ok",
+ "cfg_hash": "56e1459133e54625",
+ "quantized_layers": 0,
+ "trainable_params": 108895493,
+ "total_params_reported": 108895493,
+ "devices": [
+  "cuda:0"
+ ],
+ "peak_boundary": "reset at train start; read at train end (includes in-training validation passes; excludes final val/test prediction)",
+ "val_restored_check_f1": 0.6838343493798613,
+ "best_checkpoint": "checkpoint-64",
+ "best_ckpt_sha256": "669966f28868bb145c71e7dfd9bcd629718ab79de6a5fae3bc6c976a859a9add",
+ "best_step": 64,
+ "best_epoch": 4.0,
+ "best_val_f1_during_training": 0.6838343493798613,
+ "steps_completed": 64,
+ "epochs_completed": 4.0,
+ "trainer_state_sha256": "3f5bbf5cc725ae48b7a289876852322a737e7209ea47b54b4adeb5af96fc7a1a",
+ "train_time_min": 2.802263653278351,
+ "peak_alloc_gb": 2.238150656,
+ "peak_reserved_gb": 2.40123904,
+ "val_curve": [
+  [
+   16,
+   0.0
+  ],
+  [
+   32,
+   0.5031539390685814
+  ],
+  [
+   48,
+   0.6742185861128593
+  ],
+  [
+   64,
+   0.6838343493798613
+  ]
+ ],
+ "train_loss_curve": [
+  [
+   20,
+   1.5573598861694335
+  ],
+  [
+   40,
+   0.8290040016174316
+  ],
+  [
+   60,
+   0.6814329147338867
+  ]
+ ],
+ "val_f1": 0.6832956992070576,
+ "val_precision": 0.6883199322894625,
+ "val_recall": 0.6783442810968616,
+ "test_f1": 0.6888798037612428,
+ "test_precision": 0.6906445332513578,
+ "test_recall": 0.6871240697318789,
+ "test_conlleval_f1": 0.6890543483766397,
+ "test_conlleval_precision": 0.6847191463660157,
+ "test_conlleval_recall": 0.6934447955958813,
+ "test_token_acc": 0.9548135284306815,
+ "per_class": {
+  "all": {
+   "TP": 6740,
+   "FP": 3019,
+   "FN": 3069
+  },
+  "Chemical": {
+   "TP": 4240,
+   "FP": 1022,
+   "FN": 1145
+  },
+  "Disease": {
+   "TP": 2500,
+   "FP": 1997,
+   "FN": 1924
+  }
+ }
+}

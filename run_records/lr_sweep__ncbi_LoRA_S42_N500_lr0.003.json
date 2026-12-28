@@ -1,0 +1,98 @@
+{
+ "arm": "lr_sweep",
+ "dataset": "ncbi",
+ "method": "LoRA",
+ "seed": 42,
+ "size": "500",
+ "n_train": 500,
+ "lr": 0.003,
+ "budget": "stepmatched",
+ "label_smoothing": 0.0,
+ "val_mode": "full",
+ "n_val": 924,
+ "epochs_max": 20,
+ "steps_max": 320,
+ "eval_every": 40,
+ "patience": 3,
+ "precision": "bf16",
+ "model_id": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract",
+ "resumed": false,
+ "run": "ncbi_LoRA_S42_N500_lr0.003",
+ "status": "ok",
+ "cfg_hash": "7f063fadf6d4316e",
+ "quantized_layers": 0,
+ "trainable_params": 5310723,
+ "total_params_reported": 114204678,
+ "lora_modules": 72,
+ "devices": [
+  "cuda:0"
+ ],
+ "peak_boundary": "reset at train start; read at train end (includes in-training validation passes; excludes final val/test prediction)",
+ "val_restored_check_f1": 0.36795252225519287,
+ "best_checkpoint": "checkpoint-40",
+ "best_ckpt_sha256": "4b463486ea7c06796131c7a842b6b03aad158eec073bb13eb680afafc043d09a",
+ "best_step": 40,
+ "best_epoch": 2.5,
+ "best_val_f1_during_training": 0.36795252225519287,
+ "steps_completed": 160,
+ "epochs_completed": 10.0,
+ "trainer_state_sha256": "21d39e01b7bad9d83a7ca8986718bb5fb694768c12b37c5b6e6e4529d43399cf",
+ "train_time_min": 3.1728967666625976,
+ "peak_alloc_gb": 0.805385216,
+ "peak_reserved_gb": 0.910163968,
+ "val_curve": [
+  [
+   40,
+   0.36795252225519287
+  ],
+  [
+   80,
+   0.0
+  ],
+  [
+   120,
+   0.0
+  ],
+  [
+   160,
+   0.0
+  ]
+ ],
+ "train_loss_curve": [
+  [
+   20,
+   0.7682642936706543
+  ],
+  [
+   40,
+   0.22580537796020508
+  ],
+  [
+   60,
+   1.9268365859985352
+  ],
+  [
+   80,
+   0.7903888702392579
+  ],
+  [
+   100,
+   0.7853619575500488
+  ],
+  [
+   120,
+   0.726130199432373
+  ],
+  [
+   140,
+   0.7340848922729493
+  ],
+  [
+   160,
+   0.7229846954345703
+  ]
+ ],
+ "val_f1": 0.36795252225519287,
+ "val_precision": 0.8303571428571429,
+ "val_recall": 0.2363405336721728
+}

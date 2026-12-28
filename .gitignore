@@ -1,0 +1,7 @@
+# Written by the notebook
+Results_v2/
+Results_v2_STALE/
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/

@@ -1,0 +1,173 @@
+{
+ "arm": "ls005",
+ "dataset": "bc5cdr",
+ "method": "QLoRA",
+ "seed": 2024,
+ "size": "500",
+ "n_train": 500,
+ "lr": 0.0001,
+ "budget": "stepmatched",
+ "label_smoothing": 0.05,
+ "val_mode": "full",
+ "n_val": 5330,
+ "epochs_max": 20,
+ "steps_max": 320,
+ "eval_every": 40,
+ "patience": 3,
+ "precision": "bf16",
+ "model_id": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract",
+ "resumed": false,
+ "run": "bc5cdr_QLoRA_S2024_N500_lr0.0001",
+ "status": "ok",
+ "cfg_hash": "8d5576359eb0f220",
+ "quantized_layers": 72,
+ "quant_type": "nf4",
+ "double_quant": true,
+ "compute_dtype": "bfloat16",
+ "trainable_params": 5312261,
+ "total_params_reported": 71740426,
+ "lora_modules": 72,
+ "devices": [
+  "cuda:0"
+ ],
+ "peak_boundary": "reset at train start; read at train end (includes in-training validation passes; excludes final val/test prediction)",
+ "val_restored_check_f1": 0.8679993736625085,
+ "best_checkpoint": "checkpoint-320",
+ "best_ckpt_sha256": "8279a282fa871de04cd2e3014ea9999dd3096bbd238696522cb4de69240d6589",
+ "best_step": 320,
+ "best_epoch": 20.0,
+ "best_val_f1_during_training": 0.8679993736625085,
+ "steps_completed": 320,
+ "epochs_completed": 20.0,
+ "trainer_state_sha256": "c6d17940d324310b1a463e413a77f38a66608673f3da1e9839a3cb4260cc4db2",
+ "train_time_min": 13.800516764322916,
+ "peak_alloc_gb": 0.505895936,
+ "peak_reserved_gb": 0.773849088,
+ "val_curve": [
+  [
+   40,
+   0.5741304060309482
+  ],
+  [
+   80,
+   0.847498429976973
+  ],
+  [
+   120,
+   0.8618766581839841
+  ],
+  [
+   160,
+   0.8616082942177747
+  ],
+  [
+   200,
+   0.8650598630208606
+  ],
+  [
+   240,
+   0.8669768425504917
+  ],
+  [
+   280,
+   0.8670007307652156
+  ],
+  [
+   320,
+   0.8679993736625085
+  ]
+ ],
+ "train_loss_curve": [
+  [
+   20,
+   1.9220466613769531
+  ],
+  [
+   40,
+   0.9753574371337891
+  ],
+  [
+   60,
+   0.7151954174041748
+  ],
+  [
+   80,
+   0.6123092651367188
+  ],
+  [
+   100,
+   0.5454563140869141
+  ],
+  [
+   120,
+   0.514536714553833
+  ],
+  [
+   140,
+   0.4999375343322754
+  ],
+  [
+   160,
+   0.4926121234893799
+  ],
+  [
+   180,
+   0.4793816089630127
+  ],
+  [
+   200,
+   0.4739964008331299
+  ],
+  [
+   220,
+   0.4646275043487549
+  ],
+  [
+   240,
+   0.46702141761779786
+  ],
+  [
+   260,
+   0.4648108005523682
+  ],
+  [
+   280,
+   0.4613211631774902
+  ],
+  [
+   300,
+   0.4612422466278076
+  ],
+  [
+   320,
+   0.4625074863433838
+  ]
+ ],
+ "val_f1": 0.8673203296130176,
+ "val_precision": 0.8676823541688407,
+ "val_recall": 0.8669586070274216,
+ "test_f1": 0.8535108958837773,
+ "test_precision": 0.8447329006490265,
+ "test_recall": 0.8624732388622693,
+ "test_conlleval_f1": 0.8451995416272233,
+ "test_conlleval_precision": 0.82654453322939,
+ "test_conlleval_recall": 0.8647160770720766,
+ "test_token_acc": 0.9719303977028491,
+ "per_class": {
+  "all": {
+   "TP": 8460,
+   "FP": 1555,
+   "FN": 1349
+  },
+  "Chemical": {
+   "TP": 4944,
+   "FP": 520,
+   "FN": 441
+  },
+  "Disease": {
+   "TP": 3516,
+   "FP": 1035,
+   "FN": 908
+  }
+ }
+}

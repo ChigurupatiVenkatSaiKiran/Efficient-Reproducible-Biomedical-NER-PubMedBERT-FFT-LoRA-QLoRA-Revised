@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use this code or these run records, please cite this repository.
+type: software
+title: "Efficient and Reproducible Biomedical Named Entity Recognition: A Comparative Evaluation of Full Fine-Tuning, LoRA, and QLoRA Using PubMedBERT"
+authors:
+  - family-names: Chigurupati
+    given-names: Venkat Sai Kiran
+    affiliation: Vellore Institute of Technology, Chennai
+  - name: Sujatha M
+    affiliation: Vellore Institute of Technology, Chennai
+repository-code: https://github.com/ChigurupatiVenkatSaiKiran/Efficient-Reproducible-Biomedical-NER-PubMedBERT-FFT-LoRA-QLoRA-Revised
+keywords:
+  - biomedical named entity recognition
+  - PubMedBERT
+  - LoRA
+  - QLoRA
+  - parameter-efficient fine-tuning
+  - reproducibility

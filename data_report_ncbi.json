@@ -1,0 +1,46 @@
+{
+  "sizes": {
+    "train": 5433,
+    "validation": 924,
+    "test": 941
+  },
+  "gold_entities": {
+    "train": 5145,
+    "validation": 787,
+    "test": 960
+  },
+  "gold_bio_violations": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "truncation": {
+    "train": {
+      "sentences": 5433,
+      "sentences_truncated": 3,
+      "words_total": 136086,
+      "words_dropped": 22,
+      "entities_total": 5145,
+      "entities_fully_lost": 1,
+      "entities_partially_retained": 0
+    },
+    "validation": {
+      "sentences": 924,
+      "sentences_truncated": 0,
+      "words_total": 23969,
+      "words_dropped": 0,
+      "entities_total": 787,
+      "entities_fully_lost": 0,
+      "entities_partially_retained": 0
+    },
+    "test": {
+      "sentences": 941,
+      "sentences_truncated": 1,
+      "words_total": 24497,
+      "words_dropped": 2,
+      "entities_total": 960,
+      "entities_fully_lost": 0,
+      "entities_partially_retained": 0
+    }
+  }
+}

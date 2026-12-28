@@ -1,0 +1,51 @@
+Supplementary material for
+"Efficient and Reproducible Biomedical Named Entity Recognition: A Comparative
+Evaluation of Full Fine-Tuning, LoRA, and QLoRA Using PubMedBERT"
+
+manifest_all_runs.csv   one row per run (249): configuration hash, selected checkpoint and its
+                        SHA-256 hash, step and epoch, precision, device, number of 4-bit layers,
+                        run time, peak memory, interruption flag, software versions, and
+                        the hash of the function cells that every run used
+all_runs.csv            all scores of every run, with TP, FP, and FN by entity type
+run_records/            the full record of each run, including validation and loss curves
+subset_indices/         sentence indices of all training subsets and small validation sets,
+                        zero-based, in the order of the pinned dataset revision, and
+                        the label counts of each training subset
+tables/                 aggregated results, paired tests, error counts, selected learning rates,
+                        training and inference benchmarks; bench_*_repeat.csv hold the second
+                        pass (means as printed by the notebook); abbreviation, boundary,
+                        and overlap counts of the error analysis
+data_report_*.json      split sizes, gold entities, and truncation counts
+large encoder           microsoft/BiomedNLP-BiomedBERT-large-uncased-abstract, revision
+                        f18ff5ec008285849e7c467b2618262b0def6238 (default revision)
+provenance.json         base model and dataset revisions, software versions, global settings
+code/                   experiments_executed.ipynb: all experiments with their outputs. The last
+                        part holds the benchmark repeat, the error analyses, and the 11
+                        later runs, which were started from a second file.
+                        SHA-256 of this notebook
+                        0d8ef5f2d2a1d65e974cdbab2d1a8f9002c76ffe5ddb163ebc0684cd2cb2ddd7
+                        SHA-256 of the main file as executed (used in the manifest)
+                        0e30f3f7120e552c09505b55ba8048ddf1d549305a0e7a1a4d54f3002b6c9abb
+                        For the release, the two files were joined. Headings, comments,
+                        printed messages, and paths were edited, and progress bars and a
+                        login notice of the download library were removed. The
+                        computations and results are unchanged. Cell A5 checks the
+                        function cells against the hash of the edited cells; the
+                        manifest holds their hash as executed.
+trained models          https://huggingface.co/Venkatsaikiran/pubmedbert-ner-full-lora-qlora
+                        commit 9a7ce4a3ef14c6ae0a310ab1a81b35d08bd7db92
+                        (full training data, seed 42, one model per method)
+demonstration           https://huggingface.co/spaces/Venkatsaikiran/pubmedbert-ner-full-lora-qlora-demo
+                        (8-bit copies of these models, run in the browser)
+
+Names of the experiments (column "arm")
+  lr_sweep   learning-rate sweep, validation data only (72 runs)
+  main       step-matched protocol, BC5CDR (60 runs) and NCBI-disease (30 runs)
+  orig       fixed-budget protocol, BC5CDR (30 runs)
+  smallval   checkpoint selection on 500 validation sentences (15 runs)
+  ls005      label smoothing of 0.05 (18 runs)
+  large      BiomedBERT-large (19 runs)
+  timing500  full fine-tuning with 500 sentences, repeated for clean run times (5 runs)
+
+Sampling: random.Random(seed).shuffle(list(range(n_train))), first N indices, sorted.
+The small validation sets use seed + 1.

@@ -1,0 +1,114 @@
+{
+ "arm": "orig",
+ "dataset": "bc5cdr",
+ "method": "LoRA",
+ "seed": 7,
+ "size": "1000",
+ "n_train": 1000,
+ "lr": 0.0003,
+ "budget": "fixed4",
+ "label_smoothing": 0.05,
+ "val_mode": "full",
+ "n_val": 5330,
+ "epochs_max": 4,
+ "steps_max": 128,
+ "eval_every": "epoch",
+ "patience": 2,
+ "precision": "bf16",
+ "model_id": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract",
+ "resumed": false,
+ "run": "bc5cdr_LoRA_S7_N1000_lr0.0003",
+ "status": "ok",
+ "cfg_hash": "f7ea48a9b731e27d",
+ "quantized_layers": 0,
+ "trainable_params": 5312261,
+ "total_params_reported": 114207754,
+ "lora_modules": 72,
+ "devices": [
+  "cuda:0"
+ ],
+ "peak_boundary": "reset at train start; read at train end (includes in-training validation passes; excludes final val/test prediction)",
+ "val_restored_check_f1": 0.8805453592029366,
+ "best_checkpoint": "checkpoint-96",
+ "best_ckpt_sha256": "2e1223b0d7b6de0b2ca844f879b97d0f0a8b82f4194408686ecdaa1b3e6d7edb",
+ "best_step": 96,
+ "best_epoch": 3.0,
+ "best_val_f1_during_training": 0.8805453592029366,
+ "steps_completed": 128,
+ "epochs_completed": 4.0,
+ "trainer_state_sha256": "a40d4868ba1c1bdd42159385beb2e449d26281dfe594d7da2c20381ac66078dd",
+ "train_time_min": 4.181417588392893,
+ "peak_alloc_gb": 0.805415936,
+ "peak_reserved_gb": 0.910163968,
+ "val_curve": [
+  [
+   32,
+   0.7688600768745338
+  ],
+  [
+   64,
+   0.85083058336596
+  ],
+  [
+   96,
+   0.8805453592029366
+  ],
+  [
+   128,
+   0.8796310852591313
+  ]
+ ],
+ "train_loss_curve": [
+  [
+   20,
+   1.4219978332519532
+  ],
+  [
+   40,
+   0.7003560066223145
+  ],
+  [
+   60,
+   0.6153219223022461
+  ],
+  [
+   80,
+   0.5478591442108154
+  ],
+  [
+   100,
+   0.5445054054260254
+  ],
+  [
+   120,
+   0.5338685512542725
+  ]
+ ],
+ "val_f1": 0.8798532879224522,
+ "val_precision": 0.884348009269012,
+ "val_recall": 0.8754040246064019,
+ "test_f1": 0.8720321317809752,
+ "test_precision": 0.8697768762677485,
+ "test_recall": 0.8742991130594352,
+ "test_conlleval_f1": 0.8589915882733562,
+ "test_conlleval_precision": 0.8392336121377164,
+ "test_conlleval_recall": 0.8797023142012438,
+ "test_token_acc": 0.9743547860176413,
+ "per_class": {
+  "all": {
+   "TP": 8576,
+   "FP": 1284,
+   "FN": 1233
+  },
+  "Chemical": {
+   "TP": 4984,
+   "FP": 418,
+   "FN": 401
+  },
+  "Disease": {
+   "TP": 3592,
+   "FP": 866,
+   "FN": 832
+  }
+ }
+}

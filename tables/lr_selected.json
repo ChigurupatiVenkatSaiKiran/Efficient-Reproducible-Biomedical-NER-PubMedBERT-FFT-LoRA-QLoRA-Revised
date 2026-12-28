@@ -1,0 +1,20 @@
+{
+ "bc5cdr|Full|1000": 0.0001,
+ "bc5cdr|Full|3000": 0.0001,
+ "bc5cdr|Full|500": 5e-05,
+ "bc5cdr|Full|ALL": 5e-05,
+ "bc5cdr|LoRA|1000": 0.001,
+ "bc5cdr|LoRA|3000": 0.001,
+ "bc5cdr|LoRA|500": 0.001,
+ "bc5cdr|LoRA|ALL": 0.001,
+ "bc5cdr|QLoRA|1000": 0.0003,
+ "bc5cdr|QLoRA|3000": 0.001,
+ "bc5cdr|QLoRA|500": 0.0001,
+ "bc5cdr|QLoRA|ALL": 0.0003,
+ "ncbi|Full|500": 0.0001,
+ "ncbi|Full|ALL": 5e-05,
+ "ncbi|LoRA|500": 0.0003,
+ "ncbi|LoRA|ALL": 0.0003,
+ "ncbi|QLoRA|500": 0.001,
+ "ncbi|QLoRA|ALL": 0.0003
+}
