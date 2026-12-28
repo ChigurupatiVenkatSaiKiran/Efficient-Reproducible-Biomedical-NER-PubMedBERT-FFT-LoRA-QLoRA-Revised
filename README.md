@@ -6,10 +6,22 @@
 
 ### *Does LoRA really beat full fine-tuning when labeled data is small, or was the comparison unfair?*
 
-[![Live Demo](https://img.shields.io/badge/🤗_LIVE_DEMO-Open_in_Browser-FFD21E?style=for-the-badge)](https://huggingface.co/spaces/Venkatsaikiran/pubmedbert-ner-full-lora-qlora-demo)
-[![Trained Models](https://img.shields.io/badge/🤗_TRAINED_MODELS-Hugging_Face_Hub-2563EB?style=for-the-badge)](https://huggingface.co/Venkatsaikiran/pubmedbert-ner-full-lora-qlora)
-[![Notebook](https://img.shields.io/badge/NOTEBOOK-Executed_Code-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](code/experiments_executed.ipynb)
+<br/>
 
+[![Open in Spaces](https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-xl-dark.svg)](https://huggingface.co/spaces/Venkatsaikiran/pubmedbert-ner-full-lora-qlora-demo)
+[![Model on Hugging Face](https://huggingface.co/datasets/huggingface/badges/resolve/main/model-on-hf-xl-dark.svg)](https://huggingface.co/Venkatsaikiran/pubmedbert-ner-full-lora-qlora)
+
+### 🌟 [Try the Live Demo on Hugging Face Spaces](https://huggingface.co/spaces/Venkatsaikiran/pubmedbert-ner-full-lora-qlora-demo) 🚀
+
+**Type a biomedical sentence and see its chemicals and diseases marked. It runs in your browser, with no installation and no GPU.**
+
+👉 **Live demo:** [huggingface.co/spaces/Venkatsaikiran/pubmedbert-ner-full-lora-qlora-demo](https://huggingface.co/spaces/Venkatsaikiran/pubmedbert-ner-full-lora-qlora-demo)
+
+📦 **Trained models:** [huggingface.co/Venkatsaikiran/pubmedbert-ner-full-lora-qlora](https://huggingface.co/Venkatsaikiran/pubmedbert-ner-full-lora-qlora)
+
+<br/>
+
+[![Notebook](https://img.shields.io/badge/NOTEBOOK-Executed_Code-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](code/experiments_executed.ipynb)
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.7.1-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)
 [![Transformers](https://img.shields.io/badge/Transformers-5.3.0-8B5CF6?style=for-the-badge)](https://github.com/huggingface/transformers)
@@ -30,12 +42,6 @@
 | **Chigurupati Venkat Sai Kiran** | M.Tech CSE (AI & ML) | 2025-27 | **25MAI1006** |
 
 **Co-author:** Dr. Sujatha M · School of Computer Science and Engineering, Vellore Institute of Technology, Chennai, India
-
-<br/>
-
-### 🌟 [Try the Live Demo on Hugging Face Spaces](https://huggingface.co/spaces/Venkatsaikiran/pubmedbert-ner-full-lora-qlora-demo) 🚀
-
-**Type a biomedical sentence and see its chemicals and diseases marked. It runs in your browser, with no installation and no GPU.**
 
 <br/>
 
